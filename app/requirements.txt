@@ -1,0 +1,38 @@
+# Web Framework
+fastapi==0.110.0
+uvicorn==0.27.1
+
+# Data Validation & Environment
+pydantic==2.6.4
+python-multipart==0.0.9
+python-dotenv==1.0.1
+
+# Database
+supabase==2.4.3
+
+# Video Processing
+opencv-python==4.9.0.80
+mediapipe==0.10.11
+moviepy==1.0.3
+
+# Audio Processing
+librosa==0.10.1
+numpy==1.26.4
+soundfile==0.12.1
+
+# AI/ML Models
+
+
+# Utilities
+python-dateutil==2.8.2
+pillow==10.2.0
+
+# Logging & Monitoring
+loguru==0.7.2
+
+# AI/ML (Keras 3 compatible)
+tensorflow==2.16.1
+keras==3.0.5
+
+librosa==0.10.1
+scipy==1.11.4

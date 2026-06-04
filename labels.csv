@@ -1,0 +1,46 @@
+video_id,filename,domain,is_concern,behavior_name,notes
+1,NAME RESPONSE YES,social,0,name_response_positive,Child turns to name immediately with eye contact
+2,NAME RESPONSE NO,social,1,name_response_absent,Child does not respond to name at all
+3,GREETING RESPONSE YES,social,0,greeting_response_positive,Child responds to greeting naturally
+4,GREETING RESPONSE NO,social,1,greeting_response_absent,Child ignores greeting completely
+5,BIRDLOOKYES,social,0,environmental_attention_positive,Child looks toward bird sound and responds
+6,bird response no(new),social,1,environmental_attention_absent,Child does not orient to bird sound
+7,PRETEND,social,0,pretend_play_present,Child engages in imaginative pretend play
+8,NON PRETEND PLAY,social,1,pretend_play_absent,Child plays with objects without pretend/imagination
+9,CHILD CLAPPING (NEW),social,0,imitation_positive,Child imitates clapping when shown
+10,CLAPPING,social,0,imitation_positive,Child claps in response to instruction
+11,low risk 2,social,0,follows_instructions,Child follows multi-step instruction calmly
+12,low risk 3,social,0,follows_instructions,Child executes task correctly with good comprehension
+13,high risk 3,social,1,no_eye_contact,Child looks away 70% of time avoids eye contact completely
+14,high risk 6,social,1,refuses_instruction,Child actively refuses instruction turns away crosses arms
+15,banging head(new),rrb,1,head_banging,Child repeatedly bangs head
+16,child rocking(new),rrb,1,body_rocking,Child rocks body back and forth repetitively
+17,CHILD ROCKING CUSHION,rrb,1,body_rocking,Child rocks while sitting on cushion
+18,ROCKLING WHILE SITTING,rrb,1,body_rocking,Child rocks rhythmically while seated
+19,CONTINUOUS HAND MOVEMENT,rrb,1,repetitive_hand_movement,Child moves hands in continuous repetitive pattern
+20,REPEATED TEXTURE TOUCHING,rrb,1,repetitive_touching,Child repeatedly touches same texture in loop
+21,LIP SMACKING,rrb,1,oral_repetitive_behavior,Child repeatedly smacks lips in pattern
+22,REPOSITIONS TOY IF MOVED,rrb,1,restricted_interests,Child distressed and repositions toy back to exact spot
+23,CALM SITTING.mp4,rrb,0,calm_sitting,Child sits still with hands resting naturally no fidgeting
+24,NORMAL HAND MOVEMENT.mp4,rrb,0,normal_hand_movement,Child uses varied purposeful hand movements while playing
+25,NORMAL PLAY.mp4,rrb,0,normal_play,Child plays with varied exploratory non-repetitive actions
+26,NORMAL CLAPPING RESPONSE.mp4,rrb,0,normal_clapping,Child claps twice cleanly then stops no repetition
+27,AVOIDS TOUCH,sensory,1,touch_avoidance,Child actively avoids being touched pulls away
+28,TOUCH AVOIDANCE,sensory,1,touch_avoidance,Child avoids touch with visible distress
+29,touch avoidance (new),sensory,1,touch_avoidance,Child moves away when touch attempted
+30,MOVES AWAY(TOUCH),sensory,1,touch_avoidance,Child physically moves away from touch
+31,LOUD MUSIC,sensory,1,auditory_sensitivity,Child shows distress or abnormal reaction to loud music
+32,cooker sound(new),sensory,1,auditory_sensitivity,Child shows abnormal reaction to cooker sound
+33,NORMAL SOUND ABNORMAL BEHAVIOUR,sensory,1,auditory_sensitivity,Child shows abnormal behaviour in response to normal sound
+34,VACCUM CLEANER,sensory,1,auditory_sensitivity,Child shows extreme distress to vacuum cleaner sound
+35,high risk 4,sensory,1,emotional_distress,Child crying withdrawn refuses participation high distress
+36,NORMAL SOUND REACTION.mp4,sensory,0,normal_sound_reaction,Child startles briefly then relaxes and continues playing
+37,NORMAL TOUCH RESPONSE.mp4,sensory,0,normal_touch_response,Child accepts shoulder tap naturally no flinching
+38,CALM TRANSITION.mp4,sensory,0,calm_transition,Child accepts activity change smoothly no distress
+39,low risk 1,language,0,clear_speech,Child answers clearly with full sentence good articulation
+40,low risk 4,language,0,clear_speech,Child responds with complete sentence proper grammar
+41,low risk 5,language,0,clear_speech,Child answers clearly with calm confidence
+42,medium risk_5,language,1,speech_delay,Child struggles with articulation broken syllables long pauses
+43,medium risk 7,language,1,delayed_response,Child silent for 4 seconds then responds hesitantly shaky voice
+44,high risk 1,language,1,no_verbal_response,Child completely silent does not respond to voice at all
+45,high risk 4,language,1,no_verbal_response,Child no verbal response throughout crying and withdrawn

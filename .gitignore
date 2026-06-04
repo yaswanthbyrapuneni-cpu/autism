@@ -1,0 +1,46 @@
+# ── Python ────────────────────────────────────────────────────
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Environment / Secrets (NEVER commit these) ────────────────
+.env
+.env.*
+!.env.example
+
+# ── Temp / Upload files ───────────────────────────────────────
+tmp/
+tmp_test/
+uploads/
+/tmp/
+
+# ── ML Models (large binary files) ───────────────────────────
+models/
+*.h5
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.tflite
+
+# ── Logs ──────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.sln
